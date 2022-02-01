@@ -1,6 +1,6 @@
 # Quick instructions:
 
-![Instructional Poster](./Propaganda/Poster1_rotated.jpg)
+![Instructional Poster](https://github.com/PiMaker/ltcgi/blob/main/Propaganda/Poster1_rotated.jpg?raw=true)
 
 ### In written form:
 
