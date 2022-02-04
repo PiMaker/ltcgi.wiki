@@ -63,7 +63,27 @@ The `LTCGI_config.cginc` file contains global settings affecting all LTCGI shade
 
 # UdonSharp API
 
-TBD
+There are several functions for runtime control available, all of them callable on the LTCGI_UdonAdapter instance. To use them, put a public property of type `LTCGI_UdonAdapter` in your script, and assign it the LTCGI_Controller game object (which will automatically contain the correct Udon script).
+
+The first thing to do with the interface (preferrable in `Start`) is to get the index of the screen you want to access/modify. The index will act as a unique identifier. To do so, call:
+
+```csharp
+public int _GetIndex(GameObject screen);
+```
+
+with the GameObject that contains the LTCGI_Screen component. Note that for this to work, only one LTCGI_Screen component is allowed per GameObject.
+
+With the index at hand, you can call the following functions:
+
+```csharp
+public Color _GetColor(int screen);
+public void _SetColor(int screen, Color color);
+public void _SetTexture(int screen, uint index);
+```
+
+`screen` parameters take the index retrieved before.
+
+**NOTE:** The `color` parameter and returned color value may be in an unexpected color space. Use `Color.linear` and `Color.gamma` to convert them. Generally speaking, `_SetColor` takes `color.linear` if you want the reflected color to match the one put as `_Color` on an Unlit object such as a screen.
 
 # For shader authors
 
