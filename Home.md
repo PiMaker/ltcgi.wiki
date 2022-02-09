@@ -99,7 +99,7 @@ Note that this method of distribution does not encumber your shader with any add
 
 ## Amplify
 
-There is an Amplify example available here: https://github.com/PiMaker/ltcgi/blob/main/Shaders/Amplify/LTCGI_Amplify.shader  
+There is an Amplify example available at `_pi_/_LTCGI/Shaders/Amplify/LTCGI_Amplify.shader`.  
 You can download that file and open it in Amplify Shader Editor to see how it is configured.
 
 In general, the steps are:
