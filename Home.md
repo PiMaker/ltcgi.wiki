@@ -104,12 +104,11 @@ You can download that file and open it in Amplify Shader Editor to see how it is
 
 In general, the steps are:
 
-* Configuring the `#include` and custom tag  
+* Configure the `#include` and custom tag
+
 ![Amplify Example 1](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify1.jpg)
 
-* Setting up the custom expression node  
-![Amplify Example 2](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify2.jpg)
+* Add a `LTCGI_Contribution` node (under `Functions`) and connect it
 
-* Connecting the node  
 ![Amplify Example 3](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify3.jpg)  
 Check the example linked above to see which parameter values are expected.
