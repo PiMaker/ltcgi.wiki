@@ -96,3 +96,20 @@ To have the controller recognize your shader as LTCGI compatible, you need to in
 See z3y's integration for a good example: https://github.com/z3y/shaders/commit/0ff546a874c6ab7dc12f5762f895f3cb76b8164e
 
 Note that this method of distribution does not encumber your shader with any additional licenses.
+
+## Amplify
+
+There is an Amplify example available here: https://github.com/PiMaker/ltcgi/blob/main/Shaders/Amplify/LTCGI_Amplify.shader  
+You can download that file and open it in Amplify Shader Editor to see how it is configured.
+
+In general, the steps are:
+
+* Configuring the `#include` and custom tag  
+![Amplify Example 1](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify1.jpg)
+
+* Setting up the custom expression node  
+![Amplify Example 2](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify2.jpg)
+
+* Connecting the node  
+![Amplify Example 3](https://github.com/PiMaker/ltcgi/raw/main/Screenshots/amplify3.jpg)  
+Check the example linked above to see which parameter values are expected.
