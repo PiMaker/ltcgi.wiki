@@ -23,6 +23,8 @@ In general, disable LTCGI on materials that don't need it. That being said, espe
 
 This works on a per-renderer basis and can be configured on a screen with the "Affected Renderers" setting. It is recommended to use "Only listed" mode and put any MeshRenderers that need light from this particular screen in the "Renderer List".
 
+The default is "Distance", where only Renderers that are within a spherical radius around the center of the LTCGI_Screen are affected. Note that this detection happens at build-time, and will not update during runtime.
+
 ### Keep objects static
 
 Moving objects incur a runtime overhead from the UdonSharp script. It's not a lot, but it is measureable, and gets worse the more shared materials or dynamic renderers are affected. If all screens in a world are marked as non-dynamic, the runtime overhead is 0 as the Udon component can disable itself after world loading.
