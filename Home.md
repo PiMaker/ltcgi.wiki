@@ -87,6 +87,12 @@ public void _SetTexture(int screen, uint index);
 
 **NOTE:** The `color` parameter and returned color value may be in an unexpected color space. Use `Color.linear` and `Color.gamma` to convert them. Generally speaking, `_SetColor` takes `color.linear` if you want the reflected color to match the one put as `_Color` on an Unlit object such as a screen.
 
+You can also change the global realtime video texture input at runtime with the following function:
+```csharp
+public void _SetVideoTexture(Texture texture);
+```
+Keep in mind that this operation is fairly expensive and should only be called when necessary.
+
 # For shader authors
 
 The recommended way to include LTCGI support in your shader is by including the `LTCGI.cginc` file in your shader from the import path of this prefab. I.e. do not copy the code and distribute it with your shader, but simply include it if it exists (you can check with the `LTCGI_INCLUDED` define in C#).
