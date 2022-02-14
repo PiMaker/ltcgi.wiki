@@ -1,3 +1,9 @@
+# Most important: Supported shaders!
+
+Any object that is to *receive* light (i.e. the world around the video player) **must** use a supported shader.
+
+[Check the README](https://github.com/PiMaker/ltcgi#supported-shaders) for the up-to-date list of shaders.
+
 # Quick instructions:
 
 ![Instructional Poster](https://github.com/PiMaker/ltcgi/blob/main/Propaganda/Poster1_rotated.jpg?raw=true)
